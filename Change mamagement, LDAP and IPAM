@@ -1,0 +1,73 @@
+Learning LACP, SLA, IPAM & Port Aggregation as a Cybersecurity Student
+
+As part of my journey in cybersecurity, I’ve been expanding my knowledge into the networking side of the field—specifically LACP, SLA, IPAM, and Port Aggregation. These technologies are essential for building secure, resilient, and well-structured enterprise networks. This post covers what I’ve learned, the challenges I faced, and how I worked to overcome them.
+
+Link Aggregation Control Protocol (LACP)
+What I Learned
+
+LACP is part of the IEEE 802.3ad standard and allows multiple physical links to be bundled into a single logical interface. This improves bandwidth and provides redundancy. I learned how switches negotiate which ports to combine, and why proper configuration matters for load balancing and failover.
+
+Challenges I Faced
+
+At first, understanding how LACP negotiates active and passive modes was confusing. Misconfigurations easily caused links to flap or fail.
+
+How I Overcame It
+
+I practiced building LACP groups in virtual labs like Packet Tracer and EVE-NG. Simulating failures helped me better understand how LACP responds under real conditions.
+
+Service Level Agreements (SLA)
+What I Learned
+
+SLAs define performance guarantees such as uptime, latency, and packet delivery. In cybersecurity, understanding SLAs helps ensure that critical systems remain available and meet organizational requirements.
+
+Challenges I Faced
+
+Breaking down SLA metrics and understanding how they affect network architecture was difficult. Terms like MTTR and MTBF were overwhelming at first.
+
+How I Overcame It
+
+I studied real enterprise SLAs and compared them to service provider agreements. Making side-by-side comparisons helped clarify how SLAs differ across industries.
+
+IP Address Management (IPAM)
+What I Learned
+
+IPAM tools help centrally manage IP address allocation, DNS, DHCP, and tracking. As networks grow, IPAM becomes essential to prevent conflicts, ensure visibility, and enhance security.
+
+Challenges I Faced
+
+Understanding how IPAM integrates with DHCP and DNS at the enterprise level was one of the hardest parts. Tracking subnets, reservations, and scopes required practice.
+
+How I Overcame It
+
+I used open-source IPAM tools such as phpIPAM and practiced in Infoblox-style lab environments. Hands-on experience made the concepts far clearer than theory alone.
+
+Port Aggregation
+What I Learned
+
+Port aggregation allows multiple physical switch ports to function as a single high-throughput, redundant link. It is often paired with LACP but can also be configured statically. I learned how port aggregation improves load distribution and prevents single-point failures.
+
+Challenges I Faced
+
+Understanding when to use static aggregation versus LACP required real examples. Vendor differences (Cisco, Juniper, HP, etc.) also added complexity.
+
+How I Overcame It
+
+I tested different types of port aggregation in lab environments and studied vendor documentation. This helped me understand best practices and avoid misconfigurations.
+
+Reflections as a Cybersecurity Student
+
+Learning these networking concepts strengthened my understanding of:
+
+How secure infrastructures are built
+
+How redundancy prevents outages
+
+Why proper IP management reduces vulnerabilities
+
+How SLAs influence security planning and incident response
+
+The learning curve was steep at times, but hands-on labs, documentation, and real-world examples helped bridge the gap between theory and practical knowledge.
+
+Conclusion
+
+Diving into LACP, SLA, IPAM, and port aggregation has been challenging but rewarding. These subjects provide a strong foundation for both networking and cybersecurity. By continuing to lab regularly, read vendor documentation, and study real-world implementations, I will continue improving my understanding and skill set.
